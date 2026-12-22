@@ -1,0 +1,129 @@
+@import "tailwindcss";
+
+@keyframes pmo-hop {
+  0%, 100% {
+    transform: translateY(0) scale(1, 1);
+  }
+  18% {
+    transform: translateY(2px) scale(1.06, 0.92);
+  }
+  42% {
+    transform: translateY(-12px) scale(0.95, 1.06);
+  }
+  68% {
+    transform: translateY(0) scale(1.04, 0.95);
+  }
+  84% {
+    transform: translateY(-3px) scale(0.99, 1.01);
+  }
+}
+
+@keyframes pmo-shadow {
+  0%, 100% {
+    transform: scaleX(1);
+    opacity: 0.22;
+  }
+  42% {
+    transform: scaleX(0.68);
+    opacity: 0.1;
+  }
+  68% {
+    transform: scaleX(1.05);
+    opacity: 0.24;
+  }
+}
+
+@keyframes pmo-float {
+  0%, 100% {
+    transform: translateY(0) rotate(-6deg);
+  }
+  50% {
+    transform: translateY(-7px) rotate(6deg);
+  }
+}
+
+@keyframes pmo-float-reverse {
+  0%, 100% {
+    transform: translateY(-4px) rotate(8deg);
+  }
+  50% {
+    transform: translateY(5px) rotate(-5deg);
+  }
+}
+
+@keyframes pmo-wiggle {
+  0%, 100% {
+    transform: rotate(0deg);
+  }
+  25% {
+    transform: rotate(-14deg);
+  }
+  75% {
+    transform: rotate(14deg);
+  }
+}
+
+@keyframes pmo-blink {
+  0%, 44%, 48%, 100% {
+    transform: scaleY(1);
+  }
+  46% {
+    transform: scaleY(0.12);
+  }
+}
+
+@keyframes pmo-progress {
+  0% {
+    transform: translateX(-100%);
+  }
+  100% {
+    transform: translateX(220%);
+  }
+}
+
+@keyframes pmo-shimmer {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+.animate-pmo-hop {
+  animation: pmo-hop 1.25s cubic-bezier(0.36, 0.07, 0.19, 0.97) infinite;
+  transform-origin: center bottom;
+}
+
+.animate-pmo-shadow {
+  animation: pmo-shadow 1.25s cubic-bezier(0.36, 0.07, 0.19, 0.97) infinite;
+  transform-origin: center center;
+}
+
+.animate-pmo-float {
+  animation: pmo-float 2.2s ease-in-out infinite;
+}
+
+.animate-pmo-float-reverse {
+  animation: pmo-float-reverse 2.4s ease-in-out infinite;
+}
+
+.animate-pmo-wiggle {
+  animation: pmo-wiggle 0.9s ease-in-out infinite;
+  transform-origin: 50% 90%;
+}
+
+.animate-pmo-blink {
+  animation: pmo-blink 3.2s ease-in-out infinite;
+  transform-origin: center center;
+}
+
+.animate-pmo-progress {
+  animation: pmo-progress 1.3s ease-in-out infinite;
+}
+
+.pmo-skeleton {
+  background: linear-gradient(90deg, #f1f5f9 25%, #e2e8f0 50%, #f1f5f9 75%);
+  background-size: 200% 100%;
+  animation: pmo-shimmer 1.4s ease-in-out infinite;
+}
